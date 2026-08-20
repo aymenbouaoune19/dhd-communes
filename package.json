@@ -1,0 +1,27 @@
+{
+  "name": "dhd-communes",
+  "version": "1.0.0",
+  "description": "Algeria wilayas & communes data (58 wilayas, 1482 communes) with helper functions, for building delivery/address forms for DHD Livraison Societe and other Algerian businesses.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "files": [
+    "src",
+    "data",
+    "index.d.ts"
+  ],
+  "keywords": [
+    "algeria",
+    "wilaya",
+    "commune",
+    "dhd",
+    "dhd-livraison",
+    "delivery",
+    "address",
+    "ecommerce"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aymenbouaoune19/dhd-communes.git"
+  }
+}
